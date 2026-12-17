@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prachi Patel portfolio</title>
+<meta name="claude:search" content="A graphic design portfolio website showing social media posts, carousels, reels, festival creatives, offer ads and print work such as a brochure, newspaper ad and webinar flyer. Visitors filter the work, open any piece full size or play reels, and see brochure, offer, WhatsApp and webinar campaigns, and Meta ads campaign results with monthly leads, cost per lead and click-through rates. Clean white layout with bold type, a fanned collage of posts and a dark results band.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1012);--soft:light-dark(#f2f1ee,#1a1b1e);--ink:light-dark(#101114,#f1f0ec);--mute:light-dark(#5b5d63,#a4a6ab);--line:light-dark(#e3e2de,#2a2c30);--acc:#ff4a1c;--deep:#101114}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,48px)}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:62ch;font-size:17px;margin:14px 0 0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px;padding-inline:max(5vw,16px);max-width:none}
+nav b{font-family:Archivo;font-weight:800;font-size:19px;margin-right:auto}
+nav b i{color:var(--acc);font-style:normal}
+nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+nav .cta{background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px}
+nav .cta:hover{color:var(--bg)}
+@media(max-width:620px){nav .hide{display:none}}
+</style>
+<nav><div class="wrap"><b>Prachi Patel<i>.</i></b><a class="hide" href="#work">Work</a><a class="hide" href="#campaigns">Campaigns</a><a class="hide" href="#results">Results</a><a class="hide" href="#services">Services</a><a class="cta" href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;max-width:1240px;margin:0 auto}
+.hero h1{font-size:clamp(38px,5.6vw,68px)}
+.hero .who{margin:0 0 14px;font-weight:600;font-size:17px;color:var(--ink)}
+.hero p:not(.who){font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:52ch;margin:20px 0 28px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500}
+.fan{position:relative;aspect-ratio:1/1;max-width:620px;justify-self:center;width:100%}
+.fan img{position:absolute;width:46%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 18px 40px -14px rgb(0 0 0/.35);transition:transform .35s}
+.fan img:nth-child(1){left:0;top:16%;transform:rotate(-9deg)}
+.fan img:nth-child(2){left:16%;top:4%;transform:rotate(-3deg)}
+.fan img:nth-child(3){left:30%;top:10%;transform:rotate(3deg);z-index:2}
+.fan img:nth-child(4){left:46%;top:2%;transform:rotate(8deg)}
+.fan img:nth-child(5){left:54%;top:26%;transform:rotate(13deg);z-index:3}
+.fan:hover img:nth-child(3){transform:rotate(0) translateY(-10px)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);max-width:1240px;margin:clamp(32px,5vw,64px) auto 0}
+.stats div{background:var(--bg);padding:20px 8px 20px 0}
+.stats strong{display:block;font:800 clamp(28px,3.4vw,42px)/1 Archivo,sans-serif}
+.stats span{color:var(--mute);font-size:14px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.fan{max-width:460px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band">
+ <div class="hero">
+  <div>
+   <p class="who">Prachi Patel · Marketing Manager</p>
+   <h1>Marketing manager for social media, design and Meta ads</h1>
+   <p>I design posts, carousels, reels and print for healthcare and edtech brands, turning complex medical topics into clear, friendly visuals, and run the Meta campaigns that put them in front of the right people.</p>
+   <div class="tags"><span>Social media design</span><span>Carousels</span><span>Reels &amp; motion</span><span>Print</span><span>Meta ads</span></div>
+  </div>
+  <div class="fan" aria-hidden="true">
+   <img src="assets/social-media-carousel-post-carousel-post-1-1.jpg" alt="">
+   <img src="assets/social-media-post-post-4.jpg" alt="">
+   <img src="assets/social-media-carousel-post-carousel-post-4-1.jpg" alt="">
+   <img src="assets/fastival-post-rakshabandhan.jpg" alt="">
+   <img src="assets/social-media-carousel-post-carousel-post-2-2.jpg" alt="">
+  </div>
+ </div>
+ <div class="stats">
+  <div><strong>50</strong><span>Static designs</span></div>
+  <div><strong>6</strong><span>Reels &amp; motion pieces</span></div>
+  <div><strong>3,119</strong><span>Leads from Meta ads</span></div>
+  <div><strong>1.48M</strong><span>Ad impressions, Aug–Nov 2026</span></div>
+ </div>
+</header>
+
+<style>
+#work{background:var(--soft)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--bg);font-weight:500;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:clamp(12px,1.6vw,22px)}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:10px}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:4px;border-radius:14px}
+.thumb{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--bg)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.thumb.fit img{object-fit:contain;padding:10px}
+.card:hover .thumb img{transform:scale(1.04)}
+.badge{position:absolute;left:10px;top:10px;background:rgb(16 17 20/.82);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:99px}
+.play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 8px 24px rgb(0 0 0/.3)}
+.play::after{content:"";border-left:18px solid #fff;border-block:11px solid transparent;margin-left:5px}
+.card h3{font:600 16px/1.3 Inter,sans-serif}
+.card small{color:var(--mute);font-size:14px;display:block;margin-top:2px}
+</style>
+<section class="band" id="work">
+ <div class="wrap">
+  <div class="head">
+   <div><h2>Selected work</h2><p class="lede">Awareness content for SecOpp, an oncology second-opinion platform, plus launch offers for the STEM-S study app. Open any piece to see it full size.</p></div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filter work" style="margin-bottom:24px"></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<style>
+.show h2{margin-bottom:8px}
+.sec{padding-block:clamp(28px,4vw,56px);border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0;padding-top:0}
+.sec .lede{margin-bottom:24px}
+.zoom{all:unset;cursor:zoom-in;display:block;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px -18px rgb(0 0 0/.35)}
+.zoom:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.zoom img{width:100%;height:auto}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,32px)}
+.cap{font-weight:600;margin:12px 0 0;font-size:15px}
+.solo{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.solo h3{font:700 clamp(22px,2.4vw,30px)/1.15 Archivo,sans-serif;margin-bottom:12px}
+.solo p{color:var(--mute);margin:0;max-width:46ch}
+.bro{display:grid;gap:clamp(16px,2.4vw,28px)}
+@media(max-width:720px){.duo,.solo{grid-template-columns:1fr}}
+</style>
+<section class="band show" id="campaigns">
+ <div class="wrap">
+  <div class="sec">
+   <h2>Brochure</h2>
+   <p class="lede">Tri-fold brochure explaining the SecOpp second-opinion service, shown front and back.</p>
+   <div class="bro">
+    <div><button class="zoom" data-open="assets/brochure-front.jpg" data-t="Brochure · front" data-s="Tri-fold brochure"><img loading="lazy" src="assets/brochure-front.jpg" alt="Brochure front side"></button><p class="cap">Front side</p></div>
+    <div><button class="zoom" data-open="assets/brochure-back.jpg" data-t="Brochure · back" data-s="Tri-fold brochure"><img loading="lazy" src="assets/brochure-back.jpg" alt="Brochure back side"></button><p class="cap">Back side</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <h2>Offer campaign</h2>
+   <p class="lede">STEM-S second-anniversary offer: two ad variations promoting a flat 20% coupon, valid for one day.</p>
+   <div class="duo">
+    <div><button class="zoom" data-open="assets/offer-ad-post-offer-ad-post-1.jpg" data-t="STEM-S offer ad · variation 1" data-s="Offer campaign"><img loading="lazy" src="assets/offer-ad-post-offer-ad-post-1.jpg" alt="STEM-S offer ad variation 1"></button><p class="cap">Variation 1</p></div>
+    <div><button class="zoom" data-open="assets/offer-ad-post-offer-ad-post-2.jpg" data-t="STEM-S offer ad · variation 2" data-s="Offer campaign"><img loading="lazy" src="assets/offer-ad-post-offer-ad-post-2.jpg" alt="STEM-S offer ad variation 2"></button><p class="cap">Variation 2</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <div class="solo">
+    <button class="zoom" data-open="assets/social-media-post-post-7.jpg" data-t="WhatsApp API campaign post" data-s="Doctor referral partners"><img loading="lazy" src="assets/social-media-post-post-7.jpg" alt="WhatsApp API campaign post for doctor referral partners"></button>
+    <div><h2 style="margin-bottom:14px">WhatsApp API campaign</h2><h3>Your collaboration. Better decisions for your patients.</h3><p>A 1:1 creative sent through the WhatsApp API to doctors, inviting them to refer complex cancer cases to SecOpp for US-based expert second opinions.</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <div class="solo">
+    <button class="zoom" data-open="assets/webinar-flyer.jpg" data-t="Indo-USA webinar series flyer" data-s="Event flyer"><img loading="lazy" src="assets/webinar-flyer.jpg" alt="Indo-USA webinar series flyer"></button>
+    <div><h2 style="margin-bottom:14px">Webinar flyer</h2><h3>SecOpp Indo-USA webinar series</h3><p>A 1:1 event flyer for a panel discussion on gastrointestinal cancer, featuring a US keynote surgeon and panelists from across India, with register and join buttons.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#results{background:var(--deep);color:#f1f0ec}
+#results .lede{color:#a9abb0}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:36px 0 44px}
+.kpis strong{display:block;font:800 clamp(28px,3.6vw,46px)/1 Archivo,sans-serif}
+.kpis strong.a{color:var(--acc)}
+.kpis span{color:#a9abb0;font-size:14px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.two h3{font:700 20px/1.2 Archivo,sans-serif;margin-bottom:18px}
+.row{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:14px}
+.row>span{font-weight:600;font-size:15px}
+.bar{background:#24262b;border-radius:6px;height:38px;position:relative}
+.bar i{display:block;height:100%;border-radius:6px;background:var(--acc)}
+.bar.alt i{background:#f1f0ec}
+.bar em{position:absolute;left:12px;top:0;line-height:38px;font-style:normal;font-weight:600;font-size:14px;color:#101114;white-space:nowrap}
+.row small{grid-column:2;color:#a9abb0;font-size:13px;margin-top:-6px}
+.proof{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.proof button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid #3a3c42;background:transparent;color:#f1f0ec;font-size:14px;font-weight:500}
+.proof button:hover{border-color:#f1f0ec}
+.note{color:#8d8f95;font-size:13px;margin-top:18px;max-width:80ch}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="results">
+ <div class="wrap">
+  <h2>3,119 leads from ₹1.75 lakh of Meta ad spend in four months</h2>
+  <p class="lede">Campaign results for the creatives above, August to November 2026, taken from Meta Ads Manager.</p>
+  <div class="kpis">
+   <div><strong class="a">₹56</strong><span>Average cost per lead</span></div>
+   <div><strong>27,723</strong><span>Clicks</span></div>
+   <div><strong>1.88%</strong><span>Average click-through rate</span></div>
+   <div><strong>₹1,75,084</strong><span>Total spend managed</span></div>
+  </div>
+  <div class="two">
+   <div><h3>Leads by month</h3><div id="months"></div></div>
+   <div><h3>Highest click-through rates: all reels</h3><div id="top"></div></div>
+  </div>
+  <div class="proof" id="proof"></div>
+  <p class="note">Totals add the four monthly reports. Reach isn't summed because Meta counts unique accounts within each month. Top campaigns are drawn from the rows visible in the report screenshots.</p>
+ </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:32px}
+.svc div{background:var(--bg);padding:26px 24px}
+.svc strong{font:800 40px/1 Archivo,sans-serif;color:var(--acc);display:block;margin-bottom:14px}
+.svc h3{font:700 19px/1.2 Archivo,sans-serif;margin-bottom:8px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:20px}
+.brands div{background:var(--soft);border-radius:16px;padding:24px}
+.brands h3{font:700 22px/1.1 Archivo,sans-serif;margin-bottom:6px}
+.brands p{margin:0;color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>What I make</h2>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<style>
+#contact{background:var(--acc);color:#101114}
+#contact h2{font-size:clamp(34px,5vw,60px);max-width:16ch}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:32px}
+.cl div{border-top:2px solid #101114;padding-top:12px}
+.cl span{display:block;font-size:14px;font-weight:600}
+.cl p{margin:4px 0 0;font-size:clamp(17px,2vw,22px);font-weight:600;overflow-wrap:anywhere}.cl a{text-decoration:underline;text-underline-offset:3px}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="band" id="contact">
+ <div class="wrap">
+  <h2>Let's design something people stop scrolling for</h2>
+  <div class="cl">
+   <div><span>Email</span><p><a href="mailto:prachipokar271@gmail.com">prachipokar271@gmail.com</a></p></div>
+   <div><span>Role</span><p>Marketing Manager</p></div>
+  </div>
+ </div>
+</section>
+<footer><span>Prachi Patel · Marketing Manager · 2026</span><span>All work shown was created for the brands named.</span></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100%;color:#fff}
+dialog::backdrop{background:rgb(10 10 12/.94)}
+.lb{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:12px max(3vw,12px)}
+.lb header{display:flex;align-items:center;gap:12px}
+.lb header div{margin-right:auto}
+.lb h3{font:600 17px/1.3 Inter,sans-serif}
+.lb small{color:#a9abb0}
+.lb .stage{display:grid;place-items:center;min-height:0;padding:12px 0}
+.lb .stage img,.lb .stage video{max-width:100%;max-height:100%;border-radius:10px;object-fit:contain}
+.lb footer{justify-content:center;gap:12px;color:#a9abb0;align-items:center;padding:6px 0}
+.ib{width:48px;height:48px;border-radius:50%;border:1px solid #3a3c42;background:#1b1c20;color:#fff;font-size:20px;display:grid;place-items:center}
+.ib:hover{border-color:#fff}
+.ib[disabled]{opacity:.3;cursor:default}
+</style>
+<dialog id="lb" aria-label="Work viewer">
+ <div class="lb">
+  <header><div><h3 id="lbT"></h3><small id="lbS"></small></div><button class="ib" id="lbX" aria-label="Close">✕</button></header>
+  <div class="stage" id="lbStage"></div>
+  <footer><button class="ib" id="lbP" aria-label="Previous">‹</button><span id="lbN"></span><button class="ib" id="lbN2" aria-label="Next">›</button></footer>
+ </div>
+</dialog>
+
+<script>
+{
+const A='assets/',C=n=>A+'social-media-carousel-post-carousel-post-'+n+'-',P=n=>A+'social-media-post-post-'+n+'.jpg';
+const range=(pre,k)=>Array.from({length:k},(_,i)=>pre+(i+1)+'.jpg');
+const work=[
+ {t:'Skin cancer: myth vs fact',c:'carousel',s:'Carousel · 6 slides',img:range(C(1),6)},
+ {t:'Immunotherapy explained',c:'carousel',s:'Carousel · 4 slides',img:range(C(4),4)},
+ {t:'Summer wellness for cancer patients',c:'carousel',s:'Carousel · 6 slides',img:range(C(2),6)},
+ {t:'Patient of the week',c:'post',s:'Case study post',img:[P(4)]},
+ {t:'Brand reel',c:'reel',s:'Reel',vid:A+'reel-1.mp4',poster:A+'reel-1.jpg'},
+ {t:'Cancer nutrition FAQ',c:'carousel',s:'Carousel · 5 slides',img:range(C(3),5)},
+ {t:'Checkmate 214: eight-year results',c:'post',s:'Research post',img:[P(2)]},
+ {t:'Independence Day',c:'festival',s:'Festival post',img:[A+'fastival-post-independence-day.jpg']},
+ {t:'Everyday habits and cancer risk',c:'carousel',s:'Carousel · 7 slides',img:range(C(5),7)},
+ {t:'Patient story reel',c:'reel',s:'Reel',vid:A+'reel-2.mp4',poster:A+'reel-2.jpg'},
+ {t:'Blood cancer warning signs',c:'post',s:'Awareness post',img:[P(3)]},
+ {t:'Supplements: more isn\u2019t better',c:'carousel',s:'Carousel · 5 slides',img:range(C(6),5)},
+ {t:'Raksha Bandhan',c:'festival',s:'Festival post',img:[A+'fastival-post-rakshabandhan.jpg']},
+ {t:'Glioblastoma research highlight',c:'post',s:'Research post',img:[P(5)]},
+ {t:'Awareness reel',c:'reel',s:'Reel',vid:A+'reel-3.mp4',poster:A+'reel-3.jpg'},
+ {t:'Diwali',c:'festival',s:'Festival post',img:[A+'fastival-post-diwali-post.jpg']},
+ {t:'Did you know? Head and neck cancer',c:'post',s:'Awareness post',img:[P(1)]},
+ {t:'Explainer reel',c:'reel',s:'Reel',vid:A+'reel-4.mp4',poster:A+'reel-4.jpg'},
+ {t:'Newspaper ad',c:'print',s:'Print ad',img:[A+'newspaper-ad-pamphlet.jpg']},
+ {t:'10 years of gynecologic cancer care',c:'post',s:'Research post',img:[P(6)]},
+ {t:'New Year reel',c:'festival',s:'Festival reel',vid:A+'new-year-reel.mp4',poster:A+'new-year-reel.jpg'},
+ {t:'Promo reel',c:'reel',s:'Reel',vid:A+'reel-5.mp4',poster:A+'reel-5.jpg'},
+ {t:'Chilli peppers and cancer risk',c:'post',s:'Research post',img:[P(8)]}
+];
+const cats=[['all','All work'],['carousel','Carousels'],['post','Posts'],['reel','Reels'],['festival','Festival'],['print','Print ad']];
+let cur='all';
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+const count=k=>k==='all'?work.length:work.filter(w=>w.c===k).length;
+const drawChips=()=>{chips.innerHTML=cats.map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cur}">${l} <span style="opacity:.55">${count(k)}</span></button>`).join('')};
+const drawGrid=()=>{grid.innerHTML=work.map((w,i)=>cur!=='all'&&w.c!==cur?'':`<button class="card" data-i="${i}" aria-label="Open ${w.t}"><div class="thumb${w.fit?' fit':''}"><img loading="lazy" src="${w.poster||w.img[0]}" alt="${w.t}">${w.vid?'<span class="play"></span>':w.img.length>1?`<span class="badge">${w.img.length} ${w.c==='carousel'?'slides':'pages'}</span>`:''}</div><div><h3>${w.t}</h3><small>${w.s}</small></div></button>`).join('')};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;drawChips();drawGrid()});
+drawChips();drawGrid();
+
+/* lightbox */
+const lb=document.getElementById('lb'),st=document.getElementById('lbStage'),T=document.getElementById('lbT'),S=document.getElementById('lbS'),N=document.getElementById('lbN'),bp=document.getElementById('lbP'),bn=document.getElementById('lbN2');
+let item=null,idx=0;
+const show=()=>{T.textContent=item.t;S.textContent=item.s;
+ if(item.vid){st.innerHTML='';const v=document.createElement('video');v.src=item.vid;v.poster=item.poster;v.controls=true;v.playsInline=true;v.autoplay=true;st.append(v);N.textContent='';bp.hidden=bn.hidden=true;return}
+ bp.hidden=bn.hidden=item.img.length<2;st.innerHTML='';const im=document.createElement('img');im.src=item.img[idx];im.alt=item.t+(item.img.length>1?' — '+(idx+1):'');st.append(im);
+ N.textContent=item.img.length>1?(idx+1)+' / '+item.img.length:'';bp.disabled=idx===0;bn.disabled=idx===item.img.length-1};
+const open=(it)=>{item=it;idx=0;show();lb.showModal()};
+const close=()=>{lb.close()};
+document.getElementById('campaigns').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)open({t:b.dataset.t,s:b.dataset.s,img:[b.dataset.open]})});
+lb.addEventListener('close',()=>{st.innerHTML=''});
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(work[+c.dataset.i])});
+document.getElementById('lbX').addEventListener('click',close);
+bp.addEventListener('click',()=>{if(idx>0){idx--;show()}});
+bn.addEventListener('click',()=>{if(item.img&&idx<item.img.length-1){idx++;show()}});
+lb.addEventListener('click',e=>{if(e.target===st||e.target.classList.contains('lb'))close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')bp.click();if(e.key==='ArrowRight')bn.click()});
+
+/* results */
+const months=[['August',1079,43.34,1.72,46762],['September',764,58.60,1.73,44768],['October',690,67.83,2.16,46806],['November',586,62.71,1.94,36749]];
+const mx=Math.max(...months.map(m=>m[1]));
+document.getElementById('months').innerHTML=months.map(m=>`<div class="row"><span>${m[0].slice(0,3)}</span><div class="bar"><i style="width:${m[1]/mx*100}%"></i><em>${m[1].toLocaleString('en-IN')} leads</em></div><small>₹${m[2].toFixed(2)} per lead · ${m[3]}% CTR · ₹${m[4].toLocaleString('en-IN')} spent</small></div>`).join('');
+const top=[['November',3.37],['October',3.00],['August',2.77],['October',2.47],['August',2.41]];
+document.getElementById('top').innerHTML=top.map(t=>`<div class="row"><span>${t[1].toFixed(2)}%</span><div class="bar alt"><i style="width:${t[1]/3.37*100}%"></i><em>Reel campaign · ${t[0]}</em></div></div>`).join('')+'<p class="note" style="margin-top:4px">Account average 1.88%</p>';
+const shots=months.map(m=>({t:'Meta Ads Manager report · '+m[0]+' 2026',s:'Campaign results screenshot',img:[A+'meta-ads-campaign-with-ctr-'+m[0].toLowerCase()+'.jpg'],fit:1}));
+document.getElementById('proof').innerHTML=shots.map((s,i)=>`<button data-i="${i}">View ${months[i][0]} report</button>`).join('');
+document.getElementById('proof').addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(shots[+b.dataset.i])});
+
+/* services */
+const svc=[[33,'Carousels','Myth-vs-fact, FAQ and explainer sets across 6 carousels that turn research into swipeable stories.'],[8,'Single posts','Research highlights, awareness facts, patient case studies and a WhatsApp API campaign post.'],[6,'Reels','Short vertical videos for awareness, brand and festival moments.'],[5,'Festival & offer ads','Independence Day, Raksha Bandhan, Diwali and a STEM-S anniversary offer.'],[4,'Print','Tri-fold brochure, newspaper ad and webinar flyer.'],[4,'Months of Meta ads','Campaign setup and reporting, with leads tracked monthly.']];
+document.getElementById('svc').innerHTML=svc.map(s=>`<div><strong>${s[0]}</strong><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
